@@ -20,10 +20,10 @@ The full script is in [`credit_card.sql`](credit_card.sql) (PostgreSQL).
 ## 📊 Dashboard Preview
 
 ### Transaction Report
-![Credit Card Transaction Report] <img width="1268" height="613" alt="Screenshot 2026-12-17 131323.png" />
+![Credit Card Transaction Report] <img width="1268" height="613" alt="Screenshot 2026-12-17 131323.png" src="Screenshot 2026-12-17 131323.png" />
 
 ### Customer Report
-![Credit Card Customer Report] <img width="1268" height="613" alt="Screenshot 2026-12-17 131212.png" />
+![Credit Card Customer Report] <img width="1268" height="613" alt="Screenshot 2026-12-17 131212.png" src="Screenshot 2026-12-17 131212.png" />
 
 ## 🔑 Key Metrics
 | Metric | Value |
