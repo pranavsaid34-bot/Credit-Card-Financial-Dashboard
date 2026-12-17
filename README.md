@@ -54,9 +54,5 @@ Quarter, week start date, gender, card category, income group and payment method
 - **Power BI** for data modelling and visualisation
 - **DAX** for calculated measures and summaries
 
-## 🚀 How to Use
-1. Clone or download this repository.
-2. View the dashboard screenshots in the `images` folder.
-
 ## 👤 Author
 **Pranav Said** – <a href="https://linkedin.com/in/pranav-said-74a101286">LinkedIn</a> | <a href="https://github.com/pranavsaid34-bot">GitHub</a>
