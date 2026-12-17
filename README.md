@@ -20,10 +20,10 @@ The full script is in [`credit_card.sql`](credit_card.sql) (PostgreSQL).
 ## 📊 Dashboard Preview
 
 ### Transaction Report
-![Credit Card Transaction Report](images/transaction_report.png)
+![Credit Card Transaction Report](<img width="1268" height="613" alt="Screenshot 2026-12-17 131323.png" />)
 
 ### Customer Report
-![Credit Card Customer Report](images/customer_report.png)
+![Credit Card Customer Report](<img width="1268" height="613" alt="Screenshot 2026-12-17 131212.png" />)
 
 ## 🔑 Key Metrics
 | Metric | Value |
@@ -54,17 +54,9 @@ Quarter, week start date, gender, card category, income group and payment method
 - **Power BI** for data modelling and visualisation
 - **DAX** for calculated measures and summaries
 
-## 📁 Repository Structure
-```
-├── README.md
-├── credit_card.sql
-└── images/
-```
-
 ## 🚀 How to Use
 1. Clone or download this repository.
 2. View the dashboard screenshots in the `images` folder.
 
 ## 👤 Author
-**Your Name**
-[LinkedIn](your-link) · [GitHub](your-link)
+**Pranav Said** – <a href="https://linkedin.com/in/pranav-said-74a101286">LinkedIn</a> | <a href="https://github.com/pranavsaid34-bot">GitHub</a>
